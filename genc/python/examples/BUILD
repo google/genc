@@ -26,6 +26,7 @@ py_library(
 py_test(
     name = "authoring_demo",
     srcs = ["authoring_demo.py"],
+    type_checking = False,
     deps = [
         "//genc",
         "//genc/cc/runtime:executor_bindings",

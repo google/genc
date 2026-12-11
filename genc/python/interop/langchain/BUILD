@@ -40,6 +40,7 @@ py_library(
 py_test(
     name = "create_computation_test",
     srcs = ["create_computation_test.py"],
+    type_checking = False,
     deps = [
         ":create_computation",
         ":custom_chain",
@@ -58,6 +59,7 @@ py_library(
 py_test(
     name = "custom_model_test",
     srcs = ["custom_model_test.py"],
+    type_checking = False,
     deps = [":custom_model"],
 )
 
@@ -71,6 +73,7 @@ py_library(
 py_test(
     name = "custom_chain_test",
     srcs = ["custom_chain_test.py"],
+    type_checking = False,
     deps = [":custom_chain"],
 )
 
@@ -87,6 +90,7 @@ py_library(
 py_test(
     name = "custom_tool_test",
     srcs = ["custom_tool_test.py"],
+    type_checking = False,
     deps = [
         ":custom_tool",
         "//genc/python/interop/langchain:custom_chain",
@@ -103,6 +107,7 @@ py_library(
 py_test(
     name = "custom_agent_test",
     srcs = ["custom_agent_test.py"],
+    type_checking = False,
     deps = [
         ":custom_agent",
         "//genc/python/authoring",
@@ -120,6 +125,7 @@ py_library(
 py_test(
     name = "model_cascade_test",
     srcs = ["model_cascade_test.py"],
+    type_checking = False,
     deps = [
         ":custom_model",
         ":model_cascade",

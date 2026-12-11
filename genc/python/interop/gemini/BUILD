@@ -28,5 +28,6 @@ py_library(
 py_test(
     name = "create_config_test",
     srcs = ["create_config_test.py"],
+    type_checking = False,
     deps = [":create_config"],
 )

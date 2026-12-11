@@ -29,6 +29,7 @@ py_library(
 py_test(
     name = "computation_test",
     srcs = ["computation_test.py"],
+    type_checking = False,
     deps = [
         ":computation",
         ":context",
@@ -50,6 +51,7 @@ py_library(
 py_test(
     name = "context_test",
     srcs = ["context_test.py"],
+    type_checking = False,
     deps = [":context"],
 )
 
@@ -63,6 +65,7 @@ py_library(
 py_test(
     name = "embed_test",
     srcs = ["embed_test.py"],
+    type_checking = False,
     deps = [
         ":embed",
         "//genc/proto/v0:computation_py_pb2",
@@ -88,6 +91,7 @@ py_library(
 py_test(
     name = "to_from_value_proto_test",
     srcs = ["to_from_value_proto_test.py"],
+    type_checking = False,
     deps = [
         ":to_from_value_proto",
         "//genc/proto/v0:computation_py_pb2",

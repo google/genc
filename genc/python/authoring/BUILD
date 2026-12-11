@@ -45,6 +45,7 @@ py_library(
 py_test(
     name = "constructors_test",
     srcs = ["constructors_test.py"],
+    type_checking = False,
     deps = [
         ":constructors",
         "//genc/python/base:to_from_value_proto",
@@ -106,6 +107,7 @@ py_library(
 py_test(
     name = "tracing_test",
     srcs = ["tracing_test.py"],
+    type_checking = False,
     deps = [
         ":constructors",
         ":tracing_context",

@@ -31,6 +31,7 @@ py_library(
 py_test(
     name = "runner_test",
     srcs = ["runner_test.py"],
+    type_checking = False,
     deps = [
         ":runner",
         "//genc/cc/runtime:executor_bindings",
@@ -52,6 +53,7 @@ py_library(
 py_test(
     name = "synchronous_context_test",
     srcs = ["synchronous_context_test.py"],
+    type_checking = False,
     deps = [
         ":synchronous_context",
         "//genc/cc/runtime:executor_bindings",

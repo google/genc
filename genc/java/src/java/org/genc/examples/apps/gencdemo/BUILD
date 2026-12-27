@@ -35,7 +35,6 @@ android_library(
         "@com_google_protobuf//java/lite",
         "@maven//:androidx_annotation_annotation",
         "@maven//:androidx_appcompat_appcompat",
-        "@maven//:androidx_legacy_legacy_support_v4",
         "@maven//:com_google_flogger_flogger",
         "@maven//:com_google_guava_guava",
         "@maven//:org_chromium_net_cronet_api",
